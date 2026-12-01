@@ -114,13 +114,30 @@
   },
   {
     "date": "2026-12-01",
-    "yt_views": null,
-    "yt_subs": null,
+    "yt_views": 472,
+    "yt_subs": 0,
     "yt_videos": 16,
-    "per_video": {},
-    "pin_impressions_7d": 4,
+    "per_video": {
+      "EMg4oAERm-E": 3,
+      "8oYA_W0BkUU": 9,
+      "qmoI9LXSp-U": 13,
+      "N9hHf_wAGR8": 120,
+      "f_lwisLQQgM": 178,
+      "HP7ArNqyZu8": 22,
+      "67tBlYb1wDU": 27,
+      "CBI5NDlsURU": 34,
+      "WSDk-Wx3t14": 12,
+      "OOSxS1dkjOQ": 9,
+      "XU7yVvNRxZE": 23,
+      "W6Nrd0GzVlk": 18,
+      "oQlzAYhFPvo": 1,
+      "EvmTU5D_wGM": 0,
+      "3mPw7mFKXrE": 0,
+      "utsBIG2OCPY": 3
+    },
+    "pin_impressions_7d": 6,
     "pin_outbound_7d": 0,
     "kit_subs": null,
-    "note": "YT API quota exceeded, Kit 401; no automated runs completed 28-30.11"
+    "note": "18h run; replaces 03:01 UTC entry (YT quota then). Kit 401. No Short uploaded 28.11-1.12"
   }
 ]
