@@ -111,5 +111,16 @@
     "pin_outbound_7d": 0,
     "kit_subs": null,
     "note": "Kit 401"
+  },
+  {
+    "date": "2026-12-01",
+    "yt_views": null,
+    "yt_subs": null,
+    "yt_videos": 16,
+    "per_video": {},
+    "pin_impressions_7d": 4,
+    "pin_outbound_7d": 0,
+    "kit_subs": null,
+    "note": "YT API quota exceeded, Kit 401; no automated runs completed 28-30.11"
   }
 ]
