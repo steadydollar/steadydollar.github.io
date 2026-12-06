@@ -522,5 +522,147 @@
    "savemoney",
    "paycheck"
   ]
+ },
+ {
+  "slug": "22-tax-refund-plan",
+  "hook": [
+   "$1,200 tax refund.",
+   "Plan it now,",
+   "not in April"
+  ],
+  "hook_hi": 1,
+  "sheet": "Tax refund plan",
+  "income": [
+   "Refund",
+   "$1,200"
+  ],
+  "rows": [
+   [
+    "Emergency fund",
+    "−$500"
+   ],
+   [
+    "Credit card",
+    "−$400"
+   ],
+   [
+    "Car repair fund",
+    "−$200"
+   ],
+   [
+    "Fun money",
+    "−$100"
+   ]
+  ],
+  "total": [
+   "Left to waste",
+   "$0"
+  ],
+  "badge": "Decide before it hits your bank",
+  "title": "Plan your $1,200 tax refund before it arrives",
+  "caption": "Emergency fund, card, car repairs, a little fun. Write the plan before the money shows up.",
+  "tags": [
+   "taxrefund",
+   "budgeting",
+   "paycheck",
+   "moneytips",
+   "savemoney"
+  ]
+ },
+ {
+  "slug": "23-january-paycheck-reset",
+  "hook": [
+   "January paycheck.",
+   "December bills",
+   "still due"
+  ],
+  "hook_hi": 1,
+  "sheet": "First January paycheck",
+  "income": [
+   "Paycheck",
+   "$2,000"
+  ],
+  "rows": [
+   [
+    "Rent",
+    "−$950"
+   ],
+   [
+    "Holiday card bill",
+    "−$300"
+   ],
+   [
+    "Utilities (cold month)",
+    "−$180"
+   ],
+   [
+    "Groceries",
+    "−$270"
+   ],
+   [
+    "Gas",
+    "−$100"
+   ]
+  ],
+  "total": [
+   "Left to spend",
+   "$200"
+  ],
+  "badge": "Plan the holiday hangover",
+  "title": "Your first January paycheck after the holidays",
+  "caption": "The holiday card bill and a higher heating bill land on the same paycheck. Plan it now.",
+  "tags": [
+   "january",
+   "budgeting",
+   "paycheck",
+   "newyearbudget",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "24-irregular-bills-per-paycheck",
+  "hook": [
+   "$600 car insurance",
+   "twice a year?",
+   "Split it."
+  ],
+  "hook_hi": 2,
+  "sheet": "Yearly bills ÷ 26 paychecks",
+  "income": [
+   "Yearly bills",
+   "$2,600"
+  ],
+  "rows": [
+   [
+    "Car insurance",
+    "$1,200"
+   ],
+   [
+    "Car registration",
+    "$300"
+   ],
+   [
+    "Amazon Prime",
+    "$140"
+   ],
+   [
+    "Holidays",
+    "$960"
+   ]
+  ],
+  "total": [
+   "Set aside per paycheck",
+   "$100"
+  ],
+  "badge": "No more surprise bills",
+  "title": "Split surprise bills across every paycheck",
+  "caption": "$2,600 of yearly bills is just $100 from each biweekly paycheck. No more surprise months.",
+  "tags": [
+   "sinkingfunds",
+   "budgeting",
+   "biweekly",
+   "paycheck",
+   "budgettips"
+  ]
  }
 ]
