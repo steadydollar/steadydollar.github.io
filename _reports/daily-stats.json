@@ -294,5 +294,16 @@
     "pin_outbound_7d": 0,
     "kit_subs": null,
     "note": "Kit 401. New 4MeQjdgaEec 104 views day one"
+  },
+  {
+    "date": "2026-12-07",
+    "yt_views": null,
+    "yt_subs": null,
+    "yt_videos": null,
+    "per_video": {},
+    "pin_impressions_7d": 3,
+    "pin_outbound_7d": 0,
+    "kit_subs": null,
+    "note": "Late run 08.12 03h UTC: YouTube API quota exceeded, Kit 401. Short 22 not uploaded (quota)."
   }
 ]
