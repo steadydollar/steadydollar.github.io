@@ -305,5 +305,16 @@
     "pin_outbound_7d": 0,
     "kit_subs": null,
     "note": "Late run 08.12 03h UTC: YouTube API quota exceeded, Kit 401. Short 22 not uploaded (quota)."
+  },
+  {
+    "date": "2026-12-08",
+    "yt_views": null,
+    "yt_subs": null,
+    "yt_videos": 22,
+    "per_video": {},
+    "pin_impressions_7d": 3,
+    "pin_outbound_7d": 0,
+    "kit_subs": null,
+    "note": "YouTube API quota exceeded at 18h (2nd day); Kit 401. Short 22 GrGpS5WVPH0 uploaded 08.12. Article no-spend-january-challenge published."
   }
 ]
