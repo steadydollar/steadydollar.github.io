@@ -7,7 +7,7 @@
    "actually go?"
   ],
   "hook_hi": 2,
-  "sheet": "One paycheck · every bill",
+  "sheet": "One paycheck \u00b7 every bill",
   "income": [
    "Paycheck",
    "$1,800"
@@ -15,19 +15,19 @@
   "rows": [
    [
     "Rent",
-    "−$900"
+    "\u2212$900"
    ],
    [
     "Car payment",
-    "−$310"
+    "\u2212$310"
    ],
    [
     "Phone",
-    "−$65"
+    "\u2212$65"
    ],
    [
     "Groceries",
-    "−$250"
+    "\u2212$250"
    ]
   ],
   "total": [
@@ -187,19 +187,19 @@
   "rows": [
    [
     "Bills due this week",
-    "−$820"
+    "\u2212$820"
    ],
    [
     "Gas",
-    "−$60"
+    "\u2212$60"
    ],
    [
     "Groceries",
-    "−$180"
+    "\u2212$180"
    ],
    [
     "Takeout + coffee",
-    "−$240"
+    "\u2212$240"
    ]
   ],
   "total": [
@@ -497,15 +497,15 @@
   "rows": [
    [
     "Week 1 shop",
-    "−$140"
+    "\u2212$140"
    ],
    [
     "Week 2 shop",
-    "−$130"
+    "\u2212$130"
    ],
    [
     "Milk + bread top-up",
-    "−$30"
+    "\u2212$30"
    ]
   ],
   "total": [
@@ -539,19 +539,19 @@
   "rows": [
    [
     "Emergency fund",
-    "−$500"
+    "\u2212$500"
    ],
    [
     "Credit card",
-    "−$400"
+    "\u2212$400"
    ],
    [
     "Car repair fund",
-    "−$200"
+    "\u2212$200"
    ],
    [
     "Fun money",
-    "−$100"
+    "\u2212$100"
    ]
   ],
   "total": [
@@ -585,23 +585,23 @@
   "rows": [
    [
     "Rent",
-    "−$950"
+    "\u2212$950"
    ],
    [
     "Holiday card bill",
-    "−$300"
+    "\u2212$300"
    ],
    [
     "Utilities (cold month)",
-    "−$180"
+    "\u2212$180"
    ],
    [
     "Groceries",
-    "−$270"
+    "\u2212$270"
    ],
    [
     "Gas",
-    "−$100"
+    "\u2212$100"
    ]
   ],
   "total": [
@@ -627,7 +627,7 @@
    "Split it."
   ],
   "hook_hi": 2,
-  "sheet": "Yearly bills ÷ 26 paychecks",
+  "sheet": "Yearly bills \u00f7 26 paychecks",
   "income": [
    "Yearly bills",
    "$2,600"
@@ -661,6 +661,140 @@
    "sinkingfunds",
    "budgeting",
    "biweekly",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "25-holiday-debt-by-march",
+  "hook": [
+   "$900 holiday debt?",
+   "6 paychecks.",
+   "Gone by March."
+  ],
+  "hook_hi": 2,
+  "sheet": "Holiday debt payoff plan",
+  "income": [
+   "Holiday debt",
+   "$900"
+  ],
+  "rows": [
+   [
+    "Jan paycheck 1",
+    "$150"
+   ],
+   [
+    "Jan paycheck 2",
+    "$150"
+   ],
+   [
+    "Feb paycheck 1",
+    "$150"
+   ],
+   [
+    "Feb paycheck 2",
+    "$150"
+   ],
+   [
+    "Mar paycheck 1",
+    "$150"
+   ],
+   [
+    "Mar paycheck 2",
+    "$150"
+   ]
+  ],
+  "total": [
+   "Paid off by March",
+   "$900"
+  ],
+  "badge": "Debt-free by spring",
+  "title": "Pay off $900 of holiday debt by March",
+  "caption": "$150 from each biweekly paycheck clears $900 of holiday debt in 6 paychecks. Done by March.",
+  "tags": [
+   "holidaydebt",
+   "debtpayoff",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "26-emergency-fund-per-paycheck",
+  "hook": [
+   "No emergency fund?",
+   "Find $50",
+   "per paycheck."
+  ],
+  "hook_hi": 1,
+  "sheet": "$1,000 starter fund",
+  "income": [
+   "Goal in 20 paychecks",
+   "$1,000"
+  ],
+  "rows": [
+   [
+    "Skip 1 takeout",
+    "$20"
+   ],
+   [
+    "Cancel 1 app",
+    "$10"
+   ],
+   [
+    "Round-up leftovers",
+    "$20"
+   ]
+  ],
+  "total": [
+   "Saved per paycheck",
+   "$50"
+  ],
+  "badge": "$1,000 in 10 months",
+  "title": "Build a $1,000 emergency fund from your paycheck",
+  "caption": "$50 per biweekly paycheck = $1,000 emergency fund in 20 paychecks. No raise needed.",
+  "tags": [
+   "emergencyfund",
+   "savingmoney",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "27-rent-before-payday",
+  "hook": [
+   "Rent due on the 1st,",
+   "payday on the 5th?",
+   "Split it."
+  ],
+  "hook_hi": 2,
+  "sheet": "Rent from two paychecks",
+  "income": [
+   "Rent due the 1st",
+   "$1,400"
+  ],
+  "rows": [
+   [
+    "Paycheck A \u2192 rent",
+    "$700"
+   ],
+   [
+    "Paycheck B \u2192 rent",
+    "$700"
+   ]
+  ],
+  "total": [
+   "Rent ready early",
+   "$1,400"
+  ],
+  "badge": "Never late on rent",
+  "title": "Rent due before payday? Split it across 2 paychecks",
+  "caption": "Set aside $700 from each paycheck and rent is ready before the 1st, no matter when payday lands.",
+  "tags": [
+   "rent",
+   "biweekly",
+   "budgeting",
    "paycheck",
    "budgettips"
   ]
