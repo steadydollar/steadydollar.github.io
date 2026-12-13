@@ -316,5 +316,41 @@
     "pin_outbound_7d": 0,
     "kit_subs": null,
     "note": "YouTube API quota exceeded at 18h (2nd day); Kit 401. Short 22 GrGpS5WVPH0 uploaded 08.12. Article no-spend-january-challenge published."
+  },
+  {
+    "date": "2026-12-13",
+    "yt_views": 936,
+    "yt_subs": null,
+    "yt_videos": 24,
+    "per_video": {
+      "U5c6M9eOcus": 70,
+      "xBKg_IlVO6E": 36,
+      "GrGpS5WVPH0": 55,
+      "4MeQjdgaEec": 126,
+      "oQIwjSZGcNU": 123,
+      "EF6BnXDThsg": 16,
+      "eJ0FViAvui8": 3,
+      "5qDPnxRJV-E": 33,
+      "EMg4oAERm-E": 3,
+      "8oYA_W0BkUU": 9,
+      "qmoI9LXSp-U": 13,
+      "N9hHf_wAGR8": 120,
+      "f_lwisLQQgM": 178,
+      "HP7ArNqyZu8": 22,
+      "67tBlYb1wDU": 27,
+      "CBI5NDlsURU": 36,
+      "WSDk-Wx3t14": 12,
+      "OOSxS1dkjOQ": 9,
+      "XU7yVvNRxZE": 23,
+      "W6Nrd0GzVlk": 18,
+      "oQlzAYhFPvo": 1,
+      "EvmTU5D_wGM": 0,
+      "3mPw7mFKXrE": 0,
+      "utsBIG2OCPY": 3
+    },
+    "pin_impressions_7d": 43,
+    "pin_outbound_7d": 0,
+    "kit_subs": null,
+    "note": "channels endpoint quota exceeded (subs unknown); videos endpoint OK. Kit 401. No report runs 9-12.12."
   }
 ]
