@@ -1,191 +1,198 @@
 [
- {
-  "slug": "01-paycheck",
-  "video_id": "EvmTU5D_wGM",
-  "date_pt": "2026-11-12",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "02-debt-free-date",
-  "video_id": "3mPw7mFKXrE",
-  "date_pt": "2026-11-12",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "03-christmas-fund",
-  "video_id": "utsBIG2OCPY",
-  "date_pt": "2026-11-12",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "04-grocery-math",
-  "video_id": "oQlzAYhFPvo",
-  "date_pt": "2026-11-12",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "04-grocery-math",
-  "video_id": "ncInb5kdY-8",
-  "date_pt": "2026-11-12",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "05-money-reset",
-  "video_id": "W6Nrd0GzVlk",
-  "date_pt": "2026-11-13",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "06-thanksgiving-dinner",
-  "video_id": "XU7yVvNRxZE",
-  "date_pt": "2026-11-14",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "07-black-friday-budget",
-  "video_id": "OOSxS1dkjOQ",
-  "date_pt": "2026-11-15",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "08-holiday-road-trip",
-  "video_id": "WSDk-Wx3t14",
-  "date_pt": "2026-11-16",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "09-holiday-credit-card",
-  "video_id": "CBI5NDlsURU",
-  "date_pt": "2026-11-17",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "10-where-paycheck-goes",
-  "video_id": "67tBlYb1wDU",
-  "date_pt": "2026-11-18",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "11-rent-from-two-paychecks",
-  "video_id": "HP7ArNqyZu8",
-  "date_pt": "2026-11-19",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "12-third-paycheck-month",
-  "video_id": "f_lwisLQQgM",
-  "date_pt": "2026-11-20",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "13-50-30-20-paycheck",
-  "video_id": "N9hHf_wAGR8",
-  "date_pt": "2026-11-23",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "14-broke-after-payday",
-  "video_id": "qmoI9LXSp-U",
-  "date_pt": "2026-11-25",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "15-christmas-3-paychecks",
-  "video_id": "8oYA_W0BkUU",
-  "date_pt": "2026-11-26",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "16-subscription-leak",
-  "video_id": "EMg4oAERm-E",
-  "date_pt": "2026-11-27",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "17-match-bills-to-paychecks",
-  "video_id": null,
-  "date_pt": "2026-11-30",
-  "status": "quota",
-  "units": 0
- },
- {
-  "slug": "17-match-bills-to-paychecks",
-  "video_id": "5qDPnxRJV-E",
-  "date_pt": "2026-12-02",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "18-pay-yourself-first",
-  "video_id": "eJ0FViAvui8",
-  "date_pt": "2026-12-03",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "19-plan-your-raise",
-  "video_id": "EF6BnXDThsg",
-  "date_pt": "2026-12-04",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "20-zero-based-paycheck",
-  "video_id": "oQIwjSZGcNU",
-  "date_pt": "2026-12-05",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "21-groceries-per-paycheck",
-  "video_id": "4MeQjdgaEec",
-  "date_pt": "2026-12-06",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "22-tax-refund-plan",
-  "video_id": null,
-  "date_pt": "2026-12-07",
-  "status": "quota",
-  "units": 0
- },
- {
-  "slug": "22-tax-refund-plan",
-  "video_id": "GrGpS5WVPH0",
-  "date_pt": "2026-12-08",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "23-january-paycheck-reset",
-  "video_id": "xBKg_IlVO6E",
-  "date_pt": "2026-12-09",
-  "status": "public",
-  "units": 1600
- },
- {
-  "slug": "24-irregular-bills-per-paycheck",
-  "video_id": "U5c6M9eOcus",
-  "date_pt": "2026-12-13",
-  "status": "public",
-  "units": 1600
- }
+  {
+    "slug": "01-paycheck",
+    "video_id": "EvmTU5D_wGM",
+    "date_pt": "2026-11-12",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "02-debt-free-date",
+    "video_id": "3mPw7mFKXrE",
+    "date_pt": "2026-11-12",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "03-christmas-fund",
+    "video_id": "utsBIG2OCPY",
+    "date_pt": "2026-11-12",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "04-grocery-math",
+    "video_id": "oQlzAYhFPvo",
+    "date_pt": "2026-11-12",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "04-grocery-math",
+    "video_id": "ncInb5kdY-8",
+    "date_pt": "2026-11-12",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "05-money-reset",
+    "video_id": "W6Nrd0GzVlk",
+    "date_pt": "2026-11-13",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "06-thanksgiving-dinner",
+    "video_id": "XU7yVvNRxZE",
+    "date_pt": "2026-11-14",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "07-black-friday-budget",
+    "video_id": "OOSxS1dkjOQ",
+    "date_pt": "2026-11-15",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "08-holiday-road-trip",
+    "video_id": "WSDk-Wx3t14",
+    "date_pt": "2026-11-16",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "09-holiday-credit-card",
+    "video_id": "CBI5NDlsURU",
+    "date_pt": "2026-11-17",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "10-where-paycheck-goes",
+    "video_id": "67tBlYb1wDU",
+    "date_pt": "2026-11-18",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "11-rent-from-two-paychecks",
+    "video_id": "HP7ArNqyZu8",
+    "date_pt": "2026-11-19",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "12-third-paycheck-month",
+    "video_id": "f_lwisLQQgM",
+    "date_pt": "2026-11-20",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "13-50-30-20-paycheck",
+    "video_id": "N9hHf_wAGR8",
+    "date_pt": "2026-11-23",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "14-broke-after-payday",
+    "video_id": "qmoI9LXSp-U",
+    "date_pt": "2026-11-25",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "15-christmas-3-paychecks",
+    "video_id": "8oYA_W0BkUU",
+    "date_pt": "2026-11-26",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "16-subscription-leak",
+    "video_id": "EMg4oAERm-E",
+    "date_pt": "2026-11-27",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "17-match-bills-to-paychecks",
+    "video_id": null,
+    "date_pt": "2026-11-30",
+    "status": "quota",
+    "units": 0
+  },
+  {
+    "slug": "17-match-bills-to-paychecks",
+    "video_id": "5qDPnxRJV-E",
+    "date_pt": "2026-12-02",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "18-pay-yourself-first",
+    "video_id": "eJ0FViAvui8",
+    "date_pt": "2026-12-03",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "19-plan-your-raise",
+    "video_id": "EF6BnXDThsg",
+    "date_pt": "2026-12-04",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "20-zero-based-paycheck",
+    "video_id": "oQIwjSZGcNU",
+    "date_pt": "2026-12-05",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "21-groceries-per-paycheck",
+    "video_id": "4MeQjdgaEec",
+    "date_pt": "2026-12-06",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "22-tax-refund-plan",
+    "video_id": null,
+    "date_pt": "2026-12-07",
+    "status": "quota",
+    "units": 0
+  },
+  {
+    "slug": "22-tax-refund-plan",
+    "video_id": "GrGpS5WVPH0",
+    "date_pt": "2026-12-08",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "23-january-paycheck-reset",
+    "video_id": "xBKg_IlVO6E",
+    "date_pt": "2026-12-09",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "24-irregular-bills-per-paycheck",
+    "video_id": "U5c6M9eOcus",
+    "date_pt": "2026-12-13",
+    "status": "public",
+    "units": 1600
+  },
+  {
+    "slug": "25-holiday-debt-by-march",
+    "video_id": "9-diMbdEvb4",
+    "date_pt": "2026-12-14",
+    "status": "public",
+    "units": 1600
+  }
 ]
