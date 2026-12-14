@@ -352,5 +352,16 @@
     "pin_outbound_7d": 0,
     "kit_subs": null,
     "note": "channels endpoint quota exceeded (subs unknown); videos endpoint OK. Kit 401. No report runs 9-12.12."
+  },
+  {
+    "date": "2026-12-14",
+    "yt_views": null,
+    "yt_subs": null,
+    "yt_videos": 25,
+    "per_video": {},
+    "pin_impressions_7d": 44,
+    "pin_outbound_7d": 0,
+    "kit_subs": null,
+    "note": "YouTube API quota exceeded at 18h (playlistItems + channels 403). Short 25 9-diMbdEvb4 uploaded 14.12. Kit 401."
   }
 ]
