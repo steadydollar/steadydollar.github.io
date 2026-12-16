@@ -798,5 +798,143 @@
    "paycheck",
    "budgettips"
   ]
+ },
+ {
+  "slug": "28-car-insurance-per-paycheck",
+  "hook": [
+   "Car insurance",
+   "every 6 months?",
+   "$60 a paycheck."
+  ],
+  "hook_hi": 2,
+  "sheet": "6-month car insurance",
+  "income": [
+   "Bill every 6 months",
+   "$720"
+  ],
+  "rows": [
+   [
+    "Paychecks until due",
+    "12"
+   ],
+   [
+    "Set aside each",
+    "$60"
+   ]
+  ],
+  "total": [
+   "Ready when it's due",
+   "$720"
+  ],
+  "badge": "No surprise bill",
+  "title": "Pay a $720 car insurance bill without stress",
+  "caption": "Put $60 from each paycheck aside for 12 paychecks and the 6-month car insurance bill is already covered.",
+  "tags": [
+   "carinsurance",
+   "sinkingfunds",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "29-budget-a-2200-paycheck",
+  "hook": [
+   "Every dollar",
+   "of a $2,200 paycheck,",
+   "planned."
+  ],
+  "hook_hi": 1,
+  "sheet": "One $2,200 paycheck",
+  "income": [
+   "Paycheck",
+   "$2,200"
+  ],
+  "rows": [
+   [
+    "Rent (half)",
+    "$800"
+   ],
+   [
+    "Groceries",
+    "$350"
+   ],
+   [
+    "Car + gas",
+    "$300"
+   ],
+   [
+    "Bills",
+    "$250"
+   ],
+   [
+    "Savings",
+    "$300"
+   ],
+   [
+    "Fun",
+    "$200"
+   ]
+  ],
+  "total": [
+   "Left to plan",
+   "$0"
+  ],
+  "badge": "Every dollar has a job",
+  "title": "How I'd budget a $2,200 paycheck",
+  "caption": "$800 rent, $350 groceries, $300 car, $250 bills, $300 savings, $200 fun = $2,200. Every dollar has a job.",
+  "tags": [
+   "budgeting",
+   "paycheck",
+   "zerobasedbudget",
+   "moneytips",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "30-side-hustle-400",
+  "hook": [
+   "Extra $400",
+   "from a side hustle?",
+   "Split it like this."
+  ],
+  "hook_hi": 2,
+  "sheet": "$400 side hustle money",
+  "income": [
+   "Extra income",
+   "$400"
+  ],
+  "rows": [
+   [
+    "Taxes (25%)",
+    "$100"
+   ],
+   [
+    "Debt",
+    "$150"
+   ],
+   [
+    "Savings",
+    "$100"
+   ],
+   [
+    "Fun",
+    "$50"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$400"
+  ],
+  "badge": "Don't forget taxes",
+  "title": "What to do with $400 of side hustle money",
+  "caption": "Side hustle paid $400? $100 for taxes, $150 to debt, $100 to savings, $50 for fun.",
+  "tags": [
+   "sidehustle",
+   "extraincome",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
  }
 ]
