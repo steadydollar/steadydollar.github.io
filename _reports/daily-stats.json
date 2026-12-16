@@ -374,5 +374,16 @@
     "pin_outbound_7d": 0,
     "kit_subs": null,
     "note": "YouTube API quota exceeded at 18h (playlistItems + channels 403). Short 26 JYzn5_bYmPY uploaded 15.12. Article 52-week-money-challenge published. Kit 401."
+  },
+  {
+    "date": "2026-12-16",
+    "yt_views": null,
+    "yt_subs": null,
+    "yt_videos": 27,
+    "per_video": {},
+    "pin_impressions_7d": 35,
+    "pin_outbound_7d": 0,
+    "kit_subs": null,
+    "note": "YouTube API quota exceeded at 18h (playlistItems 403), 3rd day in a row. Short 27 jhReTISEM-k uploaded 16.12. Kit paused (free plan)."
   }
 ]
