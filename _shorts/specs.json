@@ -936,5 +936,151 @@
    "paycheck",
    "budgettips"
   ]
+ },
+ {
+  "slug": "31-budget-a-1500-biweekly-paycheck",
+  "hook": [
+   "$1,500 every",
+   "two weeks?",
+   "Here's the plan."
+  ],
+  "hook_hi": 2,
+  "sheet": "$1,500 biweekly paycheck",
+  "income": [
+   "Paycheck",
+   "$1,500"
+  ],
+  "rows": [
+   [
+    "Half of rent",
+    "$650"
+   ],
+   [
+    "Groceries",
+    "$200"
+   ],
+   [
+    "Gas",
+    "$100"
+   ],
+   [
+    "Utilities",
+    "$150"
+   ],
+   [
+    "Debt",
+    "$200"
+   ],
+   [
+    "Savings",
+    "$200"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$1,500"
+  ],
+  "badge": "Every dollar has a job",
+  "title": "How to budget a $1,500 biweekly paycheck",
+  "caption": "$1,500 every two weeks: $650 half of rent, $200 groceries, $100 gas, $150 utilities, $200 debt, $200 savings.",
+  "tags": [
+   "biweekly",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "32-yearly-bills-per-paycheck",
+  "hook": [
+   "Yearly bills",
+   "keep surprising you?",
+   "$40 a paycheck."
+  ],
+  "hook_hi": 2,
+  "sheet": "Yearly bills per paycheck",
+  "income": [
+   "Yearly bills",
+   "$1,040"
+  ],
+  "rows": [
+   [
+    "Car registration $260",
+    "$10"
+   ],
+   [
+    "Renter's insurance $156",
+    "$6"
+   ],
+   [
+    "Gifts & birthdays $390",
+    "$15"
+   ],
+   [
+    "Car repairs $234",
+    "$9"
+   ]
+  ],
+  "total": [
+   "Per paycheck (26)",
+   "$40"
+  ],
+  "badge": "No more surprise bills",
+  "title": "Yearly bills? Save $40 a paycheck",
+  "caption": "$1,040 of yearly bills / 26 paychecks = $40: $10 registration, $6 renter's insurance, $15 gifts, $9 car repairs.",
+  "tags": [
+   "sinkingfunds",
+   "paycheck",
+   "budgeting",
+   "biweekly",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "33-winter-heating-bill",
+  "hook": [
+   "Heating bill",
+   "$120 higher?",
+   "Cover it like this."
+  ],
+  "hook_hi": 2,
+  "sheet": "$120 winter heating bill",
+  "income": [
+   "Extra heating",
+   "$120"
+  ],
+  "rows": [
+   [
+    "Paycheck 1: eat out less",
+    "$40"
+   ],
+   [
+    "Paycheck 1: less fun",
+    "$20"
+   ],
+   [
+    "Paycheck 2: eat out less",
+    "$40"
+   ],
+   [
+    "Paycheck 2: less fun",
+    "$20"
+   ]
+  ],
+  "total": [
+   "Covered",
+   "$120"
+  ],
+  "badge": "No new debt",
+  "title": "Winter heating bill $120 higher? Cover it in 2 paychecks",
+  "caption": "Heating bill $120 higher this winter? Cut $60 from each of the next 2 paychecks: $40 less eating out, $20 less fun.",
+  "tags": [
+   "heatingbill",
+   "winterbills",
+   "paycheck",
+   "budgeting",
+   "budgettips"
+  ]
  }
 ]
