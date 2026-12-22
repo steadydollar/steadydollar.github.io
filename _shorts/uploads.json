@@ -229,5 +229,12 @@
     "date_pt": "2026-12-19",
     "status": "public",
     "units": 1600
+  },
+  {
+    "slug": "31-budget-a-1500-biweekly-paycheck",
+    "video_id": null,
+    "date_pt": "2026-12-21",
+    "status": "quota",
+    "units": 0
   }
 ]
