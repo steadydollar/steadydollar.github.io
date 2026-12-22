@@ -466,5 +466,16 @@
     "pin_outbound_7d": 0,
     "kit_subs": null,
     "note": "Short 29 K42qvjVu3_E uploaded 18.12. Older videos' counts unchanged vs 17.12 (YT counter lag?). Kit paused."
+  },
+  {
+    "date": "2026-12-21",
+    "yt_views": 1165,
+    "yt_subs": 0,
+    "yt_videos": 30,
+    "per_video": null,
+    "pin_impressions_7d": 26,
+    "pin_outbound_7d": 0,
+    "kit_subs": null,
+    "note": "Late run (22.12 ~04h Belgrade, usage limit). playlistItems/videos quota 403; yt_views from channels.statistics (lags). No Short/pin commits since 19.12 (runs cut off by usage limit). Kit paused."
   }
 ]
