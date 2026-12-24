@@ -1082,5 +1082,151 @@
    "budgeting",
    "budgettips"
   ]
+ },
+ {
+  "slug": "34-budget-a-1000-weekly-paycheck",
+  "hook": [
+   "Paid $1,000",
+   "every week?",
+   "Split it like this."
+  ],
+  "hook_hi": 2,
+  "sheet": "$1,000 weekly paycheck",
+  "income": [
+   "Paycheck",
+   "$1,000"
+  ],
+  "rows": [
+   [
+    "Rent (1/4 of $1,400)",
+    "$350"
+   ],
+   [
+    "Groceries",
+    "$150"
+   ],
+   [
+    "Gas",
+    "$60"
+   ],
+   [
+    "Bills",
+    "$140"
+   ],
+   [
+    "Debt",
+    "$150"
+   ],
+   [
+    "Savings",
+    "$150"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$1,000"
+  ],
+  "badge": "Rent is ready every month",
+  "title": "How to budget a $1,000 weekly paycheck",
+  "caption": "Paid $1,000 a week? $350 to rent, $150 groceries, $60 gas, $140 bills, $150 debt, $150 savings.",
+  "tags": [
+   "weeklypaycheck",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "35-save-1300-in-2027",
+  "hook": [
+   "Save $1,300",
+   "in 2027?",
+   "$50 a paycheck."
+  ],
+  "hook_hi": 2,
+  "sheet": "$50 from every paycheck",
+  "income": [
+   "Paychecks in a year",
+   "26"
+  ],
+  "rows": [
+   [
+    "After 6 paychecks",
+    "$300"
+   ],
+   [
+    "After 13 paychecks",
+    "$650"
+   ],
+   [
+    "After 20 paychecks",
+    "$1,000"
+   ],
+   [
+    "After 26 paychecks",
+    "$1,300"
+   ]
+  ],
+  "total": [
+   "Saved in a year",
+   "$1,300"
+  ],
+  "badge": "Start with paycheck 1",
+  "title": "Save $1,300 in 2027 with $50 a paycheck",
+  "caption": "Paid every two weeks? $50 x 26 paychecks = $1,300 saved by the end of the year.",
+  "tags": [
+   "savemoney",
+   "newyear",
+   "paycheck",
+   "biweekly",
+   "budgeting"
+  ]
+ },
+ {
+  "slug": "36-one-paycheck-ahead",
+  "hook": [
+   "Always waiting",
+   "for payday?",
+   "Get 1 check ahead."
+  ],
+  "hook_hi": 2,
+  "sheet": "Get $1,200 ahead",
+  "income": [
+   "Bills per paycheck",
+   "$1,200"
+  ],
+  "rows": [
+   [
+    "Eat out less",
+    "$60"
+   ],
+   [
+    "Cancel subscriptions",
+    "$25"
+   ],
+   [
+    "Smaller grocery bill",
+    "$40"
+   ],
+   [
+    "Sell or side work",
+    "$25"
+   ]
+  ],
+  "total": [
+   "Saved per paycheck",
+   "$150"
+  ],
+  "badge": "8 paychecks = $1,200",
+  "title": "How to get one paycheck ahead on bills",
+  "caption": "Free up $150 a paycheck: $60 eating out, $25 subscriptions, $40 groceries, $25 side work. 8 paychecks = $1,200, one check ahead.",
+  "tags": [
+   "paychecktopaycheck",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "savemoney"
+  ]
  }
 ]
