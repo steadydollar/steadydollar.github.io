@@ -1228,5 +1228,151 @@
    "budgettips",
    "savemoney"
   ]
+ },
+ {
+  "slug": "37-first-paycheck-of-2027",
+  "hook": [
+   "First paycheck",
+   "of 2027?",
+   "Do this first."
+  ],
+  "hook_hi": 2,
+  "sheet": "First $1,600 of 2027",
+  "income": [
+   "Paycheck",
+   "$1,600"
+  ],
+  "rows": [
+   [
+    "Bills due before payday 2",
+    "$850"
+   ],
+   [
+    "Groceries",
+    "$220"
+   ],
+   [
+    "Gas",
+    "$90"
+   ],
+   [
+    "Holiday card payoff",
+    "$240"
+   ],
+   [
+    "Starter savings",
+    "$100"
+   ],
+   [
+    "Fun money",
+    "$100"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$1,600"
+  ],
+  "badge": "Bills first, fun last",
+  "title": "Your first paycheck of 2027: a simple plan",
+  "caption": "First $1,600 of the year: $850 bills, $220 groceries, $90 gas, $240 holiday card, $100 savings, $100 fun.",
+  "tags": [
+   "newyear",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "38-1900-rent-two-paychecks",
+  "hook": [
+   "Rent is $1,900?",
+   "Paid biweekly?",
+   "Split it in two."
+  ],
+  "hook_hi": 2,
+  "sheet": "$1,900 rent, 2 paychecks",
+  "income": [
+   "Two $1,750 paychecks",
+   "$3,500"
+  ],
+  "rows": [
+   [
+    "Paycheck 1: half of rent",
+    "$950"
+   ],
+   [
+    "Paycheck 1: food, gas, bills",
+    "$800"
+   ],
+   [
+    "Paycheck 2: half of rent",
+    "$950"
+   ],
+   [
+    "Paycheck 2: food, gas, bills",
+    "$800"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$3,500"
+  ],
+  "badge": "No more broke rent week",
+  "title": "$1,900 rent on a biweekly paycheck",
+  "caption": "Two $1,750 paychecks: set aside $950 for rent from each one, and $800 is left each time for food, gas and bills.",
+  "tags": [
+   "rent",
+   "biweekly",
+   "paycheck",
+   "budgeting",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "39-summer-trip-per-paycheck",
+  "hook": [
+   "Summer trip",
+   "costs $960?",
+   "Start in January."
+  ],
+  "hook_hi": 2,
+  "sheet": "$960 trip, 12 paychecks",
+  "income": [
+   "Trip cost",
+   "$960"
+  ],
+  "rows": [
+   [
+    "Gas or flights $480",
+    "$40"
+   ],
+   [
+    "Place to stay $300",
+    "$25"
+   ],
+   [
+    "Food $120",
+    "$10"
+   ],
+   [
+    "Activities $60",
+    "$5"
+   ]
+  ],
+  "total": [
+   "Per paycheck (12)",
+   "$80"
+  ],
+  "badge": "Paid before you leave",
+  "title": "Pay for a $960 summer trip with no debt",
+  "caption": "$960 trip / 12 paychecks = $80: $40 travel, $25 place to stay, $10 food, $5 activities. Start in January, ready by mid June.",
+  "tags": [
+   "summertrip",
+   "sinkingfunds",
+   "paycheck",
+   "biweekly",
+   "budgeting"
+  ]
  }
 ]
