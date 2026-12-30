@@ -1374,5 +1374,159 @@
    "biweekly",
    "budgeting"
   ]
+ },
+ {
+  "slug": "40-budget-a-2500-biweekly-paycheck",
+  "hook": [
+   "$2,500 every",
+   "two weeks?",
+   "Give it a plan."
+  ],
+  "hook_hi": 2,
+  "sheet": "One $2,500 paycheck",
+  "income": [
+   "Paycheck",
+   "$2,500"
+  ],
+  "rows": [
+   [
+    "Half of rent",
+    "$850"
+   ],
+   [
+    "Groceries",
+    "$260"
+   ],
+   [
+    "Utilities and phone",
+    "$160"
+   ],
+   [
+    "Car and gas",
+    "$380"
+   ],
+   [
+    "Debt payoff",
+    "$350"
+   ],
+   [
+    "Savings and fun",
+    "$500"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$2,500"
+  ],
+  "badge": "Every dollar has a job",
+  "title": "How to budget a $2,500 biweekly paycheck",
+  "caption": "One $2,500 paycheck: $850 half of rent, $260 groceries, $160 utilities and phone, $380 car and gas, $350 debt, $500 savings and fun.",
+  "tags": [
+   "biweekly",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "zerobasedbudget"
+  ]
+ },
+ {
+  "slug": "41-paid-once-a-month",
+  "hook": [
+   "Paid once",
+   "a month?",
+   "Make it last."
+  ],
+  "hook_hi": 2,
+  "sheet": "$3,200 for 4 weeks",
+  "income": [
+   "Monthly paycheck",
+   "$3,200"
+  ],
+  "rows": [
+   [
+    "Payday: all bills",
+    "$1,800"
+   ],
+   [
+    "Payday: savings",
+    "$200"
+   ],
+   [
+    "Week 1 spending",
+    "$300"
+   ],
+   [
+    "Week 2 spending",
+    "$300"
+   ],
+   [
+    "Week 3 spending",
+    "$300"
+   ],
+   [
+    "Week 4 spending",
+    "$300"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$3,200"
+  ],
+  "badge": "Pay yourself weekly",
+  "title": "Paid once a month? Make $3,200 last",
+  "caption": "$3,200 monthly paycheck: $1,800 bills and $200 savings on payday, then $300 a week for groceries, gas and fun.",
+  "tags": [
+   "monthlybudget",
+   "paycheck",
+   "payday",
+   "budgeting",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "42-car-repair-450",
+  "hook": [
+   "$450 car repair?",
+   "No savings?",
+   "Use 3 paychecks."
+  ],
+  "hook_hi": 2,
+  "sheet": "$450 repair, 3 paychecks",
+  "income": [
+   "Repair bill",
+   "$450"
+  ],
+  "rows": [
+   [
+    "Eat out less",
+    "$60"
+   ],
+   [
+    "Skip new clothes",
+    "$40"
+   ],
+   [
+    "Smaller grocery bill",
+    "$30"
+   ],
+   [
+    "Pause streaming",
+    "$20"
+   ]
+  ],
+  "total": [
+   "Freed per check",
+   "$150"
+  ],
+  "badge": "3 paychecks = $450",
+  "title": "Cover a $450 car repair in 3 paychecks",
+  "caption": "Free up $150 a paycheck: $60 eating out, $40 clothes, $30 groceries, $20 streaming. 3 paychecks = $450, repair covered.",
+  "tags": [
+   "carrepair",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
  }
 ]
