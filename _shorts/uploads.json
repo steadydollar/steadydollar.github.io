@@ -306,5 +306,12 @@
     "date_pt": "2026-12-31",
     "status": "public",
     "units": 1600
+  },
+  {
+    "slug": "41-paid-once-a-month",
+    "video_id": "gVa6cK25kIQ",
+    "date_pt": "2027-01-01",
+    "status": "public",
+    "units": 1600
   }
 ]
