@@ -1528,5 +1528,143 @@
    "budgettips",
    "moneytips"
   ]
+ },
+ {
+  "slug": "43-valentines-day-120",
+  "hook": [
+   "Valentine's Day",
+   "costs $120?",
+   "Start this payday."
+  ],
+  "hook_hi": 2,
+  "sheet": "Valentine's Day, no debt",
+  "income": [
+   "Total cost",
+   "$120"
+  ],
+  "rows": [
+   [
+    "Dinner for two",
+    "$70"
+   ],
+   [
+    "Gift",
+    "$35"
+   ],
+   [
+    "Card + flowers",
+    "$15"
+   ]
+  ],
+  "total": [
+   "Per paycheck (3)",
+   "$40"
+  ],
+  "badge": "$40 x 3 paychecks = $120",
+  "title": "Pay for Valentine's Day with $40 a paycheck",
+  "caption": "A $120 Valentine's Day: $70 dinner, $35 gift, $15 card and flowers. Set aside $40 from 3 paychecks and it's paid before February 14.",
+  "tags": [
+   "valentinesday",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "44-budget-a-1200-biweekly-paycheck",
+  "hook": [
+   "$1,200 paycheck?",
+   "Every 2 weeks?",
+   "Split it like this."
+  ],
+  "hook_hi": 2,
+  "sheet": "One $1,200 paycheck",
+  "income": [
+   "Paycheck",
+   "$1,200"
+  ],
+  "rows": [
+   [
+    "Half of the rent",
+    "$520"
+   ],
+   [
+    "Groceries",
+    "$220"
+   ],
+   [
+    "Utilities + phone",
+    "$140"
+   ],
+   [
+    "Gas",
+    "$120"
+   ],
+   [
+    "Savings",
+    "$50"
+   ],
+   [
+    "Spending money",
+    "$150"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$1,200"
+  ],
+  "badge": "Left without a job: $0",
+  "title": "How to budget a $1,200 biweekly paycheck",
+  "caption": "One $1,200 paycheck: $520 half the rent, $220 groceries, $140 utilities and phone, $120 gas, $50 savings, $150 spending. Every dollar planned.",
+  "tags": [
+   "biweeklybudget",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "45-rent-went-up-150",
+  "hook": [
+   "Rent went up",
+   "$150 a month?",
+   "Find $75 a paycheck."
+  ],
+  "hook_hi": 2,
+  "sheet": "Cover a rent increase",
+  "income": [
+   "Rent increase",
+   "$150"
+  ],
+  "rows": [
+   [
+    "Eat out less",
+    "$35"
+   ],
+   [
+    "Cheaper phone plan",
+    "$20"
+   ],
+   [
+    "Cancel subscriptions",
+    "$20"
+   ]
+  ],
+  "total": [
+   "Freed per check",
+   "$75"
+  ],
+  "badge": "2 paychecks = $150",
+  "title": "Rent went up $150? Cover it from 2 paychecks",
+  "caption": "Rent up $150 a month? Free up $75 a paycheck: $35 eating out, $20 phone plan, $20 subscriptions. 2 paychecks = $150, covered.",
+  "tags": [
+   "rentincrease",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
  }
 ]
