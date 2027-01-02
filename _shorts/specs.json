@@ -1,0 +1,1670 @@
+[
+ {
+  "slug": "10-where-paycheck-goes",
+  "hook": [
+   "$1,800 paycheck.",
+   "Where does it",
+   "actually go?"
+  ],
+  "hook_hi": 2,
+  "sheet": "One paycheck \u00b7 every bill",
+  "income": [
+   "Paycheck",
+   "$1,800"
+  ],
+  "rows": [
+   [
+    "Rent",
+    "\u2212$900"
+   ],
+   [
+    "Car payment",
+    "\u2212$310"
+   ],
+   [
+    "Phone",
+    "\u2212$65"
+   ],
+   [
+    "Groceries",
+    "\u2212$250"
+   ]
+  ],
+  "total": [
+   "Left to spend",
+   "$275"
+  ],
+  "badge": "Know this BEFORE you swipe",
+  "title": "Where does a $1,800 paycheck actually go?",
+  "caption": "Rent, car, phone, groceries: $1,525 gone before you buy anything. $275 is what's really left. Plan it before payday.",
+  "tags": [
+   "paycheck",
+   "budgeting",
+   "paychecktopaycheck",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "11-rent-from-two-paychecks",
+  "hook": [
+   "Rent due on the 1st?",
+   "Paid on the 15th",
+   "and the 30th?"
+  ],
+  "hook_hi": 1,
+  "sheet": "Split rent across 2 paychecks",
+  "income": null,
+  "rows": [
+   [
+    "Rent due on the 1st",
+    "$1,200"
+   ],
+   [
+    "From paycheck 1 (15th)",
+    "$600"
+   ],
+   [
+    "From paycheck 2 (30th)",
+    "$600"
+   ]
+  ],
+  "total": [
+   "Ready on the 1st",
+   "$1,200"
+  ],
+  "badge": "No more late fees",
+  "title": "How to pay rent when payday doesn't line up",
+  "caption": "Set aside half the rent from each paycheck and it's ready on the 1st. No scramble, no late fee.",
+  "tags": [
+   "rent",
+   "budgeting",
+   "paycheck",
+   "biweeklybudget",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "12-third-paycheck-month",
+  "hook": [
+   "Paid every 2 weeks?",
+   "Twice a year you get",
+   "a 3rd paycheck"
+  ],
+  "hook_hi": 1,
+  "sheet": "The extra paycheck plan",
+  "income": [
+   "Extra paycheck",
+   "$1,400"
+  ],
+  "rows": [
+   [
+    "Emergency fund",
+    "$500"
+   ],
+   [
+    "Christmas gifts",
+    "$400"
+   ],
+   [
+    "Extra on debt",
+    "$300"
+   ],
+   [
+    "Fun money",
+    "$200"
+   ]
+  ],
+  "total": [
+   "Planned",
+   "$1,400"
+  ],
+  "badge": "2 extra paychecks = $2,800 a year",
+  "title": "The 3-paycheck month nobody plans for",
+  "caption": "Paid biweekly means 26 paychecks, not 24. Plan the 2 extra ones before they disappear.",
+  "tags": [
+   "biweeklybudget",
+   "paycheck",
+   "budgeting",
+   "savingmoney",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "13-50-30-20-paycheck",
+  "hook": [
+   "$2,000 paycheck.",
+   "The 50/30/20 split"
+  ],
+  "hook_hi": 1,
+  "sheet": "50 / 30 / 20 rule",
+  "income": [
+   "Paycheck",
+   "$2,000"
+  ],
+  "rows": [
+   [
+    "Needs (50%)",
+    "$1,000"
+   ],
+   [
+    "Wants (30%)",
+    "$600"
+   ],
+   [
+    "Savings + debt (20%)",
+    "$400"
+   ]
+  ],
+  "total": [
+   "Every dollar",
+   "$2,000"
+  ],
+  "badge": "Start here, then adjust",
+  "title": "The 50/30/20 rule on a $2,000 paycheck",
+  "caption": "Needs $1,000, wants $600, savings and debt $400. The simplest way to split a paycheck.",
+  "tags": [
+   "503020",
+   "budgeting",
+   "paycheck",
+   "budgetingtips",
+   "personalfinance"
+  ]
+ },
+ {
+  "slug": "14-broke-after-payday",
+  "hook": [
+   "Broke 3 days",
+   "after payday?",
+   "Here's why"
+  ],
+  "hook_hi": 2,
+  "sheet": "First week after payday",
+  "income": [
+   "Paycheck",
+   "$1,500"
+  ],
+  "rows": [
+   [
+    "Bills due this week",
+    "\u2212$820"
+   ],
+   [
+    "Gas",
+    "\u2212$60"
+   ],
+   [
+    "Groceries",
+    "\u2212$180"
+   ],
+   [
+    "Takeout + coffee",
+    "\u2212$240"
+   ]
+  ],
+  "total": [
+   "Left for 2 weeks",
+   "$200"
+  ],
+  "badge": "Cut takeout in half: +$120",
+  "title": "Why you're broke 3 days after payday",
+  "caption": "$240 on takeout and coffee in one week leaves $200 for the next 13 days. Plan the paycheck first.",
+  "tags": [
+   "paychecktopaycheck",
+   "budgeting",
+   "savemoney",
+   "moneytips",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "15-christmas-3-paychecks",
+  "hook": [
+   "$450 for Christmas.",
+   "3 paychecks left.",
+   "No credit card."
+  ],
+  "hook_hi": 2,
+  "sheet": "Christmas from 3 paychecks",
+  "income": null,
+  "rows": [
+   [
+    "Paycheck Nov 21",
+    "$150"
+   ],
+   [
+    "Paycheck Dec 5",
+    "$150"
+   ],
+   [
+    "Paycheck Dec 19",
+    "$150"
+   ]
+  ],
+  "total": [
+   "Gift budget",
+   "$450"
+  ],
+  "badge": "$0 on the credit card in January",
+  "title": "Pay for Christmas from 3 paychecks",
+  "caption": "$150 from each of the next 3 paychecks = $450 for gifts, paid in cash. Start with the next one.",
+  "tags": [
+   "christmasbudget",
+   "holidaybudget",
+   "paycheck",
+   "budgeting",
+   "debtfree"
+  ]
+ },
+ {
+  "slug": "16-subscription-leak",
+  "hook": [
+   "$15 here, $10 there.",
+   "What it really",
+   "costs you"
+  ],
+  "hook_hi": 1,
+  "sheet": "Monthly subscriptions",
+  "income": null,
+  "rows": [
+   [
+    "Streaming (3)",
+    "$46"
+   ],
+   [
+    "Music",
+    "$11"
+   ],
+   [
+    "Phone apps",
+    "$18"
+   ],
+   [
+    "Gym you skip",
+    "$40"
+   ]
+  ],
+  "total": [
+   "Every month",
+   "$115"
+  ],
+  "badge": "$1,380 a year",
+  "title": "Small subscriptions, $1,380 a year",
+  "caption": "Four little charges add up to $115 a month. Put them on your paycheck plan and cancel one.",
+  "tags": [
+   "subscriptions",
+   "savemoney",
+   "budgeting",
+   "moneytips",
+   "frugalliving"
+  ]
+ },
+ {
+  "slug": "17-match-bills-to-paychecks",
+  "hook": [
+   "Stop paying bills late.",
+   "Give every bill",
+   "a paycheck"
+  ],
+  "hook_hi": 1,
+  "sheet": "Bills by paycheck",
+  "income": null,
+  "rows": [
+   [
+    "Paycheck 1: Rent",
+    "$950"
+   ],
+   [
+    "Paycheck 1: Phone",
+    "$70"
+   ],
+   [
+    "Paycheck 2: Car",
+    "$320"
+   ],
+   [
+    "Paycheck 2: Insurance",
+    "$140"
+   ],
+   [
+    "Paycheck 2: Utilities",
+    "$120"
+   ]
+  ],
+  "total": [
+   "Bills covered",
+   "5 of 5"
+  ],
+  "badge": "Each paycheck has a job",
+  "title": "Match every bill to a paycheck",
+  "caption": "Write each bill under the paycheck that pays it. You'll see a short paycheck coming before it happens.",
+  "tags": [
+   "billcalendar",
+   "budgeting",
+   "paycheck",
+   "paychecktopaycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "18-pay-yourself-first",
+  "hook": [
+   "Save $50 a paycheck.",
+   "Here's what",
+   "it turns into"
+  ],
+  "hook_hi": 1,
+  "sheet": "$50 every 2 weeks",
+  "income": null,
+  "rows": [
+   [
+    "After 3 months",
+    "$300"
+   ],
+   [
+    "After 6 months",
+    "$650"
+   ],
+   [
+    "After 1 year",
+    "$1,300"
+   ]
+  ],
+  "total": [
+   "Emergency fund",
+   "$1,300"
+  ],
+  "badge": "Move it the day you get paid",
+  "title": "$50 a paycheck becomes $1,300",
+  "caption": "26 paychecks a year x $50 = $1,300. Take it out first, before you spend anything.",
+  "tags": [
+   "emergencyfund",
+   "savingmoney",
+   "payyourselffirst",
+   "budgeting",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "19-plan-your-raise",
+  "hook": [
+   "Got a raise?",
+   "Plan it before",
+   "it disappears"
+  ],
+  "hook_hi": 1,
+  "sheet": "Raise plan",
+  "income": [
+   "Extra per paycheck",
+   "$200"
+  ],
+  "rows": [
+   [
+    "Extra on debt",
+    "$100"
+   ],
+   [
+    "Savings",
+    "$60"
+   ],
+   [
+    "Fun money",
+    "$40"
+   ]
+  ],
+  "total": [
+   "Planned",
+   "$200"
+  ],
+  "badge": "$5,200 a year not wasted",
+  "title": "What to do with a $200 raise",
+  "caption": "Give the raise a plan on day one: $100 debt, $60 savings, $40 fun. That's $5,200 a year with a plan.",
+  "tags": [
+   "raise",
+   "budgeting",
+   "debtfree",
+   "paycheck",
+   "personalfinance"
+  ]
+ },
+ {
+  "slug": "20-zero-based-paycheck",
+  "hook": [
+   "$2,200 paycheck.",
+   "Give every dollar",
+   "a job"
+  ],
+  "hook_hi": 1,
+  "sheet": "Zero-based paycheck",
+  "income": [
+   "Paycheck",
+   "$2,200"
+  ],
+  "rows": [
+   [
+    "Bills",
+    "$1,350"
+   ],
+   [
+    "Groceries",
+    "$280"
+   ],
+   [
+    "Gas",
+    "$120"
+   ],
+   [
+    "Savings",
+    "$200"
+   ],
+   [
+    "Debt",
+    "$150"
+   ],
+   [
+    "Fun",
+    "$100"
+   ]
+  ],
+  "total": [
+   "Left with no job",
+   "$0"
+  ],
+  "badge": "Nothing 'just disappears'",
+  "title": "Zero-based budget on one paycheck",
+  "caption": "Every dollar of the $2,200 gets a job before payday. $0 left unassigned means $0 wasted.",
+  "tags": [
+   "zerobasedbudget",
+   "budgeting",
+   "paycheck",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "21-groceries-per-paycheck",
+  "hook": [
+   "$300 groceries",
+   "per paycheck.",
+   "Family of 3."
+  ],
+  "hook_hi": 1,
+  "sheet": "Groceries for 2 weeks",
+  "income": [
+   "Grocery budget",
+   "$300"
+  ],
+  "rows": [
+   [
+    "Week 1 shop",
+    "\u2212$140"
+   ],
+   [
+    "Week 2 shop",
+    "\u2212$130"
+   ],
+   [
+    "Milk + bread top-up",
+    "\u2212$30"
+   ]
+  ],
+  "total": [
+   "Left",
+   "$0"
+  ],
+  "badge": "No panic trips mid-week",
+  "title": "$300 groceries per paycheck for a family of 3",
+  "caption": "Two planned shops and one small top-up. Put the number on your paycheck plan first.",
+  "tags": [
+   "groceries",
+   "groceryhacks",
+   "budgeting",
+   "savemoney",
+   "paycheck"
+  ]
+ },
+ {
+  "slug": "22-tax-refund-plan",
+  "hook": [
+   "$1,200 tax refund.",
+   "Plan it now,",
+   "not in April"
+  ],
+  "hook_hi": 1,
+  "sheet": "Tax refund plan",
+  "income": [
+   "Refund",
+   "$1,200"
+  ],
+  "rows": [
+   [
+    "Emergency fund",
+    "\u2212$500"
+   ],
+   [
+    "Credit card",
+    "\u2212$400"
+   ],
+   [
+    "Car repair fund",
+    "\u2212$200"
+   ],
+   [
+    "Fun money",
+    "\u2212$100"
+   ]
+  ],
+  "total": [
+   "Left to waste",
+   "$0"
+  ],
+  "badge": "Decide before it hits your bank",
+  "title": "Plan your $1,200 tax refund before it arrives",
+  "caption": "Emergency fund, card, car repairs, a little fun. Write the plan before the money shows up.",
+  "tags": [
+   "taxrefund",
+   "budgeting",
+   "paycheck",
+   "moneytips",
+   "savemoney"
+  ]
+ },
+ {
+  "slug": "23-january-paycheck-reset",
+  "hook": [
+   "January paycheck.",
+   "December bills",
+   "still due"
+  ],
+  "hook_hi": 1,
+  "sheet": "First January paycheck",
+  "income": [
+   "Paycheck",
+   "$2,000"
+  ],
+  "rows": [
+   [
+    "Rent",
+    "\u2212$950"
+   ],
+   [
+    "Holiday card bill",
+    "\u2212$300"
+   ],
+   [
+    "Utilities (cold month)",
+    "\u2212$180"
+   ],
+   [
+    "Groceries",
+    "\u2212$270"
+   ],
+   [
+    "Gas",
+    "\u2212$100"
+   ]
+  ],
+  "total": [
+   "Left to spend",
+   "$200"
+  ],
+  "badge": "Plan the holiday hangover",
+  "title": "Your first January paycheck after the holidays",
+  "caption": "The holiday card bill and a higher heating bill land on the same paycheck. Plan it now.",
+  "tags": [
+   "january",
+   "budgeting",
+   "paycheck",
+   "newyearbudget",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "24-irregular-bills-per-paycheck",
+  "hook": [
+   "$600 car insurance",
+   "twice a year?",
+   "Split it."
+  ],
+  "hook_hi": 2,
+  "sheet": "Yearly bills \u00f7 26 paychecks",
+  "income": [
+   "Yearly bills",
+   "$2,600"
+  ],
+  "rows": [
+   [
+    "Car insurance",
+    "$1,200"
+   ],
+   [
+    "Car registration",
+    "$300"
+   ],
+   [
+    "Amazon Prime",
+    "$140"
+   ],
+   [
+    "Holidays",
+    "$960"
+   ]
+  ],
+  "total": [
+   "Set aside per paycheck",
+   "$100"
+  ],
+  "badge": "No more surprise bills",
+  "title": "Split surprise bills across every paycheck",
+  "caption": "$2,600 of yearly bills is just $100 from each biweekly paycheck. No more surprise months.",
+  "tags": [
+   "sinkingfunds",
+   "budgeting",
+   "biweekly",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "25-holiday-debt-by-march",
+  "hook": [
+   "$900 holiday debt?",
+   "6 paychecks.",
+   "Gone by March."
+  ],
+  "hook_hi": 2,
+  "sheet": "Holiday debt payoff plan",
+  "income": [
+   "Holiday debt",
+   "$900"
+  ],
+  "rows": [
+   [
+    "Jan paycheck 1",
+    "$150"
+   ],
+   [
+    "Jan paycheck 2",
+    "$150"
+   ],
+   [
+    "Feb paycheck 1",
+    "$150"
+   ],
+   [
+    "Feb paycheck 2",
+    "$150"
+   ],
+   [
+    "Mar paycheck 1",
+    "$150"
+   ],
+   [
+    "Mar paycheck 2",
+    "$150"
+   ]
+  ],
+  "total": [
+   "Paid off by March",
+   "$900"
+  ],
+  "badge": "Debt-free by spring",
+  "title": "Pay off $900 of holiday debt by March",
+  "caption": "$150 from each biweekly paycheck clears $900 of holiday debt in 6 paychecks. Done by March.",
+  "tags": [
+   "holidaydebt",
+   "debtpayoff",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "26-emergency-fund-per-paycheck",
+  "hook": [
+   "No emergency fund?",
+   "Find $50",
+   "per paycheck."
+  ],
+  "hook_hi": 1,
+  "sheet": "$1,000 starter fund",
+  "income": [
+   "Goal in 20 paychecks",
+   "$1,000"
+  ],
+  "rows": [
+   [
+    "Skip 1 takeout",
+    "$20"
+   ],
+   [
+    "Cancel 1 app",
+    "$10"
+   ],
+   [
+    "Round-up leftovers",
+    "$20"
+   ]
+  ],
+  "total": [
+   "Saved per paycheck",
+   "$50"
+  ],
+  "badge": "$1,000 in 10 months",
+  "title": "Build a $1,000 emergency fund from your paycheck",
+  "caption": "$50 per biweekly paycheck = $1,000 emergency fund in 20 paychecks. No raise needed.",
+  "tags": [
+   "emergencyfund",
+   "savingmoney",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "27-rent-before-payday",
+  "hook": [
+   "Rent due on the 1st,",
+   "payday on the 5th?",
+   "Split it."
+  ],
+  "hook_hi": 2,
+  "sheet": "Rent from two paychecks",
+  "income": [
+   "Rent due the 1st",
+   "$1,400"
+  ],
+  "rows": [
+   [
+    "Paycheck A \u2192 rent",
+    "$700"
+   ],
+   [
+    "Paycheck B \u2192 rent",
+    "$700"
+   ]
+  ],
+  "total": [
+   "Rent ready early",
+   "$1,400"
+  ],
+  "badge": "Never late on rent",
+  "title": "Rent due before payday? Split it across 2 paychecks",
+  "caption": "Set aside $700 from each paycheck and rent is ready before the 1st, no matter when payday lands.",
+  "tags": [
+   "rent",
+   "biweekly",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "28-car-insurance-per-paycheck",
+  "hook": [
+   "Car insurance",
+   "every 6 months?",
+   "$60 a paycheck."
+  ],
+  "hook_hi": 2,
+  "sheet": "6-month car insurance",
+  "income": [
+   "Bill every 6 months",
+   "$720"
+  ],
+  "rows": [
+   [
+    "Paychecks until due",
+    "12"
+   ],
+   [
+    "Set aside each",
+    "$60"
+   ]
+  ],
+  "total": [
+   "Ready when it's due",
+   "$720"
+  ],
+  "badge": "No surprise bill",
+  "title": "Pay a $720 car insurance bill without stress",
+  "caption": "Put $60 from each paycheck aside for 12 paychecks and the 6-month car insurance bill is already covered.",
+  "tags": [
+   "carinsurance",
+   "sinkingfunds",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "29-budget-a-2200-paycheck",
+  "hook": [
+   "Every dollar",
+   "of a $2,200 paycheck,",
+   "planned."
+  ],
+  "hook_hi": 1,
+  "sheet": "One $2,200 paycheck",
+  "income": [
+   "Paycheck",
+   "$2,200"
+  ],
+  "rows": [
+   [
+    "Rent (half)",
+    "$800"
+   ],
+   [
+    "Groceries",
+    "$350"
+   ],
+   [
+    "Car + gas",
+    "$300"
+   ],
+   [
+    "Bills",
+    "$250"
+   ],
+   [
+    "Savings",
+    "$300"
+   ],
+   [
+    "Fun",
+    "$200"
+   ]
+  ],
+  "total": [
+   "Left to plan",
+   "$0"
+  ],
+  "badge": "Every dollar has a job",
+  "title": "How I'd budget a $2,200 paycheck",
+  "caption": "$800 rent, $350 groceries, $300 car, $250 bills, $300 savings, $200 fun = $2,200. Every dollar has a job.",
+  "tags": [
+   "budgeting",
+   "paycheck",
+   "zerobasedbudget",
+   "moneytips",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "30-side-hustle-400",
+  "hook": [
+   "Extra $400",
+   "from a side hustle?",
+   "Split it like this."
+  ],
+  "hook_hi": 2,
+  "sheet": "$400 side hustle money",
+  "income": [
+   "Extra income",
+   "$400"
+  ],
+  "rows": [
+   [
+    "Taxes (25%)",
+    "$100"
+   ],
+   [
+    "Debt",
+    "$150"
+   ],
+   [
+    "Savings",
+    "$100"
+   ],
+   [
+    "Fun",
+    "$50"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$400"
+  ],
+  "badge": "Don't forget taxes",
+  "title": "What to do with $400 of side hustle money",
+  "caption": "Side hustle paid $400? $100 for taxes, $150 to debt, $100 to savings, $50 for fun.",
+  "tags": [
+   "sidehustle",
+   "extraincome",
+   "budgeting",
+   "paycheck",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "31-budget-a-1500-biweekly-paycheck",
+  "hook": [
+   "$1,500 every",
+   "two weeks?",
+   "Here's the plan."
+  ],
+  "hook_hi": 2,
+  "sheet": "$1,500 biweekly paycheck",
+  "income": [
+   "Paycheck",
+   "$1,500"
+  ],
+  "rows": [
+   [
+    "Half of rent",
+    "$650"
+   ],
+   [
+    "Groceries",
+    "$200"
+   ],
+   [
+    "Gas",
+    "$100"
+   ],
+   [
+    "Utilities",
+    "$150"
+   ],
+   [
+    "Debt",
+    "$200"
+   ],
+   [
+    "Savings",
+    "$200"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$1,500"
+  ],
+  "badge": "Every dollar has a job",
+  "title": "How to budget a $1,500 biweekly paycheck",
+  "caption": "$1,500 every two weeks: $650 half of rent, $200 groceries, $100 gas, $150 utilities, $200 debt, $200 savings.",
+  "tags": [
+   "biweekly",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "32-yearly-bills-per-paycheck",
+  "hook": [
+   "Yearly bills",
+   "keep surprising you?",
+   "$40 a paycheck."
+  ],
+  "hook_hi": 2,
+  "sheet": "Yearly bills per paycheck",
+  "income": [
+   "Yearly bills",
+   "$1,040"
+  ],
+  "rows": [
+   [
+    "Car registration $260",
+    "$10"
+   ],
+   [
+    "Renter's insurance $156",
+    "$6"
+   ],
+   [
+    "Gifts & birthdays $390",
+    "$15"
+   ],
+   [
+    "Car repairs $234",
+    "$9"
+   ]
+  ],
+  "total": [
+   "Per paycheck (26)",
+   "$40"
+  ],
+  "badge": "No more surprise bills",
+  "title": "Yearly bills? Save $40 a paycheck",
+  "caption": "$1,040 of yearly bills / 26 paychecks = $40: $10 registration, $6 renter's insurance, $15 gifts, $9 car repairs.",
+  "tags": [
+   "sinkingfunds",
+   "paycheck",
+   "budgeting",
+   "biweekly",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "33-winter-heating-bill",
+  "hook": [
+   "Heating bill",
+   "$120 higher?",
+   "Cover it like this."
+  ],
+  "hook_hi": 2,
+  "sheet": "$120 winter heating bill",
+  "income": [
+   "Extra heating",
+   "$120"
+  ],
+  "rows": [
+   [
+    "Paycheck 1: eat out less",
+    "$40"
+   ],
+   [
+    "Paycheck 1: less fun",
+    "$20"
+   ],
+   [
+    "Paycheck 2: eat out less",
+    "$40"
+   ],
+   [
+    "Paycheck 2: less fun",
+    "$20"
+   ]
+  ],
+  "total": [
+   "Covered",
+   "$120"
+  ],
+  "badge": "No new debt",
+  "title": "Winter heating bill $120 higher? Cover it in 2 paychecks",
+  "caption": "Heating bill $120 higher this winter? Cut $60 from each of the next 2 paychecks: $40 less eating out, $20 less fun.",
+  "tags": [
+   "heatingbill",
+   "winterbills",
+   "paycheck",
+   "budgeting",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "34-budget-a-1000-weekly-paycheck",
+  "hook": [
+   "Paid $1,000",
+   "every week?",
+   "Split it like this."
+  ],
+  "hook_hi": 2,
+  "sheet": "$1,000 weekly paycheck",
+  "income": [
+   "Paycheck",
+   "$1,000"
+  ],
+  "rows": [
+   [
+    "Rent (1/4 of $1,400)",
+    "$350"
+   ],
+   [
+    "Groceries",
+    "$150"
+   ],
+   [
+    "Gas",
+    "$60"
+   ],
+   [
+    "Bills",
+    "$140"
+   ],
+   [
+    "Debt",
+    "$150"
+   ],
+   [
+    "Savings",
+    "$150"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$1,000"
+  ],
+  "badge": "Rent is ready every month",
+  "title": "How to budget a $1,000 weekly paycheck",
+  "caption": "Paid $1,000 a week? $350 to rent, $150 groceries, $60 gas, $140 bills, $150 debt, $150 savings.",
+  "tags": [
+   "weeklypaycheck",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "35-save-1300-in-2027",
+  "hook": [
+   "Save $1,300",
+   "in 2027?",
+   "$50 a paycheck."
+  ],
+  "hook_hi": 2,
+  "sheet": "$50 from every paycheck",
+  "income": [
+   "Paychecks in a year",
+   "26"
+  ],
+  "rows": [
+   [
+    "After 6 paychecks",
+    "$300"
+   ],
+   [
+    "After 13 paychecks",
+    "$650"
+   ],
+   [
+    "After 20 paychecks",
+    "$1,000"
+   ],
+   [
+    "After 26 paychecks",
+    "$1,300"
+   ]
+  ],
+  "total": [
+   "Saved in a year",
+   "$1,300"
+  ],
+  "badge": "Start with paycheck 1",
+  "title": "Save $1,300 in 2027 with $50 a paycheck",
+  "caption": "Paid every two weeks? $50 x 26 paychecks = $1,300 saved by the end of the year.",
+  "tags": [
+   "savemoney",
+   "newyear",
+   "paycheck",
+   "biweekly",
+   "budgeting"
+  ]
+ },
+ {
+  "slug": "36-one-paycheck-ahead",
+  "hook": [
+   "Always waiting",
+   "for payday?",
+   "Get 1 check ahead."
+  ],
+  "hook_hi": 2,
+  "sheet": "Get $1,200 ahead",
+  "income": [
+   "Bills per paycheck",
+   "$1,200"
+  ],
+  "rows": [
+   [
+    "Eat out less",
+    "$60"
+   ],
+   [
+    "Cancel subscriptions",
+    "$25"
+   ],
+   [
+    "Smaller grocery bill",
+    "$40"
+   ],
+   [
+    "Sell or side work",
+    "$25"
+   ]
+  ],
+  "total": [
+   "Saved per paycheck",
+   "$150"
+  ],
+  "badge": "8 paychecks = $1,200",
+  "title": "How to get one paycheck ahead on bills",
+  "caption": "Free up $150 a paycheck: $60 eating out, $25 subscriptions, $40 groceries, $25 side work. 8 paychecks = $1,200, one check ahead.",
+  "tags": [
+   "paychecktopaycheck",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "savemoney"
+  ]
+ },
+ {
+  "slug": "37-first-paycheck-of-2027",
+  "hook": [
+   "First paycheck",
+   "of 2027?",
+   "Do this first."
+  ],
+  "hook_hi": 2,
+  "sheet": "First $1,600 of 2027",
+  "income": [
+   "Paycheck",
+   "$1,600"
+  ],
+  "rows": [
+   [
+    "Bills due before payday 2",
+    "$850"
+   ],
+   [
+    "Groceries",
+    "$220"
+   ],
+   [
+    "Gas",
+    "$90"
+   ],
+   [
+    "Holiday card payoff",
+    "$240"
+   ],
+   [
+    "Starter savings",
+    "$100"
+   ],
+   [
+    "Fun money",
+    "$100"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$1,600"
+  ],
+  "badge": "Bills first, fun last",
+  "title": "Your first paycheck of 2027: a simple plan",
+  "caption": "First $1,600 of the year: $850 bills, $220 groceries, $90 gas, $240 holiday card, $100 savings, $100 fun.",
+  "tags": [
+   "newyear",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "38-1900-rent-two-paychecks",
+  "hook": [
+   "Rent is $1,900?",
+   "Paid biweekly?",
+   "Split it in two."
+  ],
+  "hook_hi": 2,
+  "sheet": "$1,900 rent, 2 paychecks",
+  "income": [
+   "Two $1,750 paychecks",
+   "$3,500"
+  ],
+  "rows": [
+   [
+    "Paycheck 1: half of rent",
+    "$950"
+   ],
+   [
+    "Paycheck 1: food, gas, bills",
+    "$800"
+   ],
+   [
+    "Paycheck 2: half of rent",
+    "$950"
+   ],
+   [
+    "Paycheck 2: food, gas, bills",
+    "$800"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$3,500"
+  ],
+  "badge": "No more broke rent week",
+  "title": "$1,900 rent on a biweekly paycheck",
+  "caption": "Two $1,750 paychecks: set aside $950 for rent from each one, and $800 is left each time for food, gas and bills.",
+  "tags": [
+   "rent",
+   "biweekly",
+   "paycheck",
+   "budgeting",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "39-summer-trip-per-paycheck",
+  "hook": [
+   "Summer trip",
+   "costs $960?",
+   "Start in January."
+  ],
+  "hook_hi": 2,
+  "sheet": "$960 trip, 12 paychecks",
+  "income": [
+   "Trip cost",
+   "$960"
+  ],
+  "rows": [
+   [
+    "Gas or flights $480",
+    "$40"
+   ],
+   [
+    "Place to stay $300",
+    "$25"
+   ],
+   [
+    "Food $120",
+    "$10"
+   ],
+   [
+    "Activities $60",
+    "$5"
+   ]
+  ],
+  "total": [
+   "Per paycheck (12)",
+   "$80"
+  ],
+  "badge": "Paid before you leave",
+  "title": "Pay for a $960 summer trip with no debt",
+  "caption": "$960 trip / 12 paychecks = $80: $40 travel, $25 place to stay, $10 food, $5 activities. Start in January, ready by mid June.",
+  "tags": [
+   "summertrip",
+   "sinkingfunds",
+   "paycheck",
+   "biweekly",
+   "budgeting"
+  ]
+ },
+ {
+  "slug": "40-budget-a-2500-biweekly-paycheck",
+  "hook": [
+   "$2,500 every",
+   "two weeks?",
+   "Give it a plan."
+  ],
+  "hook_hi": 2,
+  "sheet": "One $2,500 paycheck",
+  "income": [
+   "Paycheck",
+   "$2,500"
+  ],
+  "rows": [
+   [
+    "Half of rent",
+    "$850"
+   ],
+   [
+    "Groceries",
+    "$260"
+   ],
+   [
+    "Utilities and phone",
+    "$160"
+   ],
+   [
+    "Car and gas",
+    "$380"
+   ],
+   [
+    "Debt payoff",
+    "$350"
+   ],
+   [
+    "Savings and fun",
+    "$500"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$2,500"
+  ],
+  "badge": "Every dollar has a job",
+  "title": "How to budget a $2,500 biweekly paycheck",
+  "caption": "One $2,500 paycheck: $850 half of rent, $260 groceries, $160 utilities and phone, $380 car and gas, $350 debt, $500 savings and fun.",
+  "tags": [
+   "biweekly",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "zerobasedbudget"
+  ]
+ },
+ {
+  "slug": "41-paid-once-a-month",
+  "hook": [
+   "Paid once",
+   "a month?",
+   "Make it last."
+  ],
+  "hook_hi": 2,
+  "sheet": "$3,200 for 4 weeks",
+  "income": [
+   "Monthly paycheck",
+   "$3,200"
+  ],
+  "rows": [
+   [
+    "Payday: all bills",
+    "$1,800"
+   ],
+   [
+    "Payday: savings",
+    "$200"
+   ],
+   [
+    "Week 1 spending",
+    "$300"
+   ],
+   [
+    "Week 2 spending",
+    "$300"
+   ],
+   [
+    "Week 3 spending",
+    "$300"
+   ],
+   [
+    "Week 4 spending",
+    "$300"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$3,200"
+  ],
+  "badge": "Pay yourself weekly",
+  "title": "Paid once a month? Make $3,200 last",
+  "caption": "$3,200 monthly paycheck: $1,800 bills and $200 savings on payday, then $300 a week for groceries, gas and fun.",
+  "tags": [
+   "monthlybudget",
+   "paycheck",
+   "payday",
+   "budgeting",
+   "budgettips"
+  ]
+ },
+ {
+  "slug": "42-car-repair-450",
+  "hook": [
+   "$450 car repair?",
+   "No savings?",
+   "Use 3 paychecks."
+  ],
+  "hook_hi": 2,
+  "sheet": "$450 repair, 3 paychecks",
+  "income": [
+   "Repair bill",
+   "$450"
+  ],
+  "rows": [
+   [
+    "Eat out less",
+    "$60"
+   ],
+   [
+    "Skip new clothes",
+    "$40"
+   ],
+   [
+    "Smaller grocery bill",
+    "$30"
+   ],
+   [
+    "Pause streaming",
+    "$20"
+   ]
+  ],
+  "total": [
+   "Freed per check",
+   "$150"
+  ],
+  "badge": "3 paychecks = $450",
+  "title": "Cover a $450 car repair in 3 paychecks",
+  "caption": "Free up $150 a paycheck: $60 eating out, $40 clothes, $30 groceries, $20 streaming. 3 paychecks = $450, repair covered.",
+  "tags": [
+   "carrepair",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "43-valentines-day-120",
+  "hook": [
+   "Valentine's Day",
+   "costs $120?",
+   "Start this payday."
+  ],
+  "hook_hi": 2,
+  "sheet": "Valentine's Day, no debt",
+  "income": [
+   "Total cost",
+   "$120"
+  ],
+  "rows": [
+   [
+    "Dinner for two",
+    "$70"
+   ],
+   [
+    "Gift",
+    "$35"
+   ],
+   [
+    "Card + flowers",
+    "$15"
+   ]
+  ],
+  "total": [
+   "Per paycheck (3)",
+   "$40"
+  ],
+  "badge": "$40 x 3 paychecks = $120",
+  "title": "Pay for Valentine's Day with $40 a paycheck",
+  "caption": "A $120 Valentine's Day: $70 dinner, $35 gift, $15 card and flowers. Set aside $40 from 3 paychecks and it's paid before February 14.",
+  "tags": [
+   "valentinesday",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "44-budget-a-1200-biweekly-paycheck",
+  "hook": [
+   "$1,200 paycheck?",
+   "Every 2 weeks?",
+   "Split it like this."
+  ],
+  "hook_hi": 2,
+  "sheet": "One $1,200 paycheck",
+  "income": [
+   "Paycheck",
+   "$1,200"
+  ],
+  "rows": [
+   [
+    "Half of the rent",
+    "$520"
+   ],
+   [
+    "Groceries",
+    "$220"
+   ],
+   [
+    "Utilities + phone",
+    "$140"
+   ],
+   [
+    "Gas",
+    "$120"
+   ],
+   [
+    "Savings",
+    "$50"
+   ],
+   [
+    "Spending money",
+    "$150"
+   ]
+  ],
+  "total": [
+   "All planned",
+   "$1,200"
+  ],
+  "badge": "Left without a job: $0",
+  "title": "How to budget a $1,200 biweekly paycheck",
+  "caption": "One $1,200 paycheck: $520 half the rent, $220 groceries, $140 utilities and phone, $120 gas, $50 savings, $150 spending. Every dollar planned.",
+  "tags": [
+   "biweeklybudget",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ },
+ {
+  "slug": "45-rent-went-up-150",
+  "hook": [
+   "Rent went up",
+   "$150 a month?",
+   "Find $75 a paycheck."
+  ],
+  "hook_hi": 2,
+  "sheet": "Cover a rent increase",
+  "income": [
+   "Rent increase",
+   "$150"
+  ],
+  "rows": [
+   [
+    "Eat out less",
+    "$35"
+   ],
+   [
+    "Cheaper phone plan",
+    "$20"
+   ],
+   [
+    "Cancel subscriptions",
+    "$20"
+   ]
+  ],
+  "total": [
+   "Freed per check",
+   "$75"
+  ],
+  "badge": "2 paychecks = $150",
+  "title": "Rent went up $150? Cover it from 2 paychecks",
+  "caption": "Rent up $150 a month? Free up $75 a paycheck: $35 eating out, $20 phone plan, $20 subscriptions. 2 paychecks = $150, covered.",
+  "tags": [
+   "rentincrease",
+   "paycheck",
+   "budgeting",
+   "budgettips",
+   "moneytips"
+  ]
+ }
+]
